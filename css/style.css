@@ -1,0 +1,95 @@
+
+
+body{
+    background-color: #EDE2D6;
+margin-top: 100px;
+
+}
+
+
+.headline {
+font-size: 35px;
+font-family: "Inter", sans serif;
+font-weight: 400;
+font-style: normal;
+font-optical-sizing: auto;
+margin-left: 50px;
+}
+
+.break-line{
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+section .second-headliners{
+    margin-left: 50px;
+    font-size: 30px;
+    font-family: "Inter", sans serif;
+    font-weight:300
+}
+
+.bullets{
+
+    margin-left: 50px;
+    font-size: 16px;
+    font-family: "Inter", sans serif;
+    font-weight: 300;
+    line-height: 28px;
+
+}
+
+.descriptions{
+    margin-left: 70px;
+    font-size: 16px;
+    font-family: "Inter", sans serif;
+    font-weight: 300;
+    line-height: 10px;
+    font-style: italic;
+}
+#connect{
+    font-style: italic;
+}
+
+#community-pic{
+    width: 500px;
+}
+
+.container1{
+display: flex;
+flex-direction: row;
+}
+
+.container-bullets{
+    flex-direction: column;
+}
+
+.pic-container{
+margin-left: 450px;
+width: 100px;
+}
+
+#pakkens-indhold{
+margin-top: 120px;
+}
+
+#totebag-pic{
+    margin-left: 150px;
+}
+
+.footer{
+    background-color:#D3DED7 ;
+padding: 40px 20px;
+}
+
+.footer-indhold{
+display: flex;
+flex-direction: row;
+justify-content: space-around;
+font-family:"Inter", sans serif;
+font-weight: 200;
+}
+
+.footer-line{
+border-color: rgb(42, 41, 41);
+border-width: 0.001em;
+}
